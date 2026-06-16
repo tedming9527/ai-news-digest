@@ -1,0 +1,23 @@
+{
+  "name": "ai-news-digest",
+  "version": "1.0.0",
+  "description": "AI 新闻聚合 CLI 工具 - 每日 AI 新闻日报",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.2",
+    "marked": "^15.0.12",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^9.0.0",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node-cron": "^3.0.11",
+    "@types/nodemailer": "^8.0.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
